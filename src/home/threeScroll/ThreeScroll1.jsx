@@ -131,5 +131,4 @@ const ThreeScroll1 = () => {
     </div>
   );
 };
-
 export default ThreeScroll1;

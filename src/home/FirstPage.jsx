@@ -17,7 +17,7 @@ const FirstPage = () => {
   tl.fromTo(
     loaderRef.current.querySelectorAll(".textSpan"),
     { y: 110, },
-    { y: 0, opacity: 1, duration: 1.2, stagger: 0.04 }
+    { y: 0, opacity: 1, duration: 1.2, stagger: 0.04, ease: "power3.out" }
   )
     .fromTo(
       loaderRef.current.querySelectorAll(".textSpanSmall"),
@@ -56,12 +56,12 @@ const FirstPage = () => {
 
   tl.to(
     loaderRef.current.querySelectorAll(".textSpan"),
-    { y: -110, duration: 1, stagger: 0.04 },
+    { y: -110, duration: 1, stagger: 0.04, ease: "power3.out" },
     "-=1.8"
   )
     .to(
       loaderRef.current.querySelectorAll(".textSpanSmall"),
-      { opacity: 0, duration: 1, delay: -0.2, stagger: 0.018, ease: "power3.out" },
+      { opacity: 0, duration: 1, delay: -0.2, stagger: 0.018, ease: "power1.out" },
       "-=1.8"
     );
 
@@ -105,7 +105,7 @@ const FirstPage = () => {
         <div className="absolute flex flex-col items-center">
           <div className=" overflow-hidden h-26.25 -translate-y-1">
             <h1 className="flex font-[regular] text-white text-8xl font-medium">
-            {"Paris-By-Emily".split("").map((l, i) => (
+            {"Paris-By-Sahil".split("").map((l, i) => (
               <span key={i} className="textSpan inline-block">
                 {l}
               </span>
@@ -114,7 +114,7 @@ const FirstPage = () => {
           </div>
 
           <h2 className="flex font-[regular2] transform -translate-y-5 text-white text-xl tracking-[2px] mt-4">
-            {"The-Official-Brand-Of-Netflixs-Emily-In-Paris"
+            {"The-Official-Brand-Of-Netflix-Sahil-In-Paris"
               .split("")
               .map((l, i) => (
                 <span key={i} className="textSpanSmall inline-block">

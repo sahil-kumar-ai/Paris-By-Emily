@@ -10,9 +10,9 @@ export function initSmoothScroll() {
   if (lenis) return lenis;
 
   lenis = new Lenis({
-    duration: 1.9,           
+    duration: 1,           
     smoothWheel: true,
-    smoothTouch: true,
+    smoothTouch: false,
     wheelMultiplier: 1.3,       
     touchMultiplier: 1.7,
     easing: (t) => 1 - Math.pow(1 - t, 3),
@@ -37,8 +37,6 @@ export function initSmoothScroll() {
 
     ScrollTrigger.update();
   });
-
-  // GSAP ticker sync
   gsap.ticker.add((time) => {
     lenis.raf(time * 1000);
   });

@@ -46,7 +46,7 @@ const FisrtTextScroll = () => {
             Discover experiences
           </h1>
           <img
-            src="https://cdn.prod.website-files.com/684fc56fc7e02f3dad4a6138/68ccf07824442bd8b0d70869_sticker-montmartre-tour.avif"
+            src="../Media/Taj.avif"
             className="w-30 h-auto scale-250"
             alt=""
           />

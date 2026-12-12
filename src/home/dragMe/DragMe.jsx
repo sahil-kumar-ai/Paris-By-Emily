@@ -65,35 +65,35 @@ useGSAP(() => {
 
       <div
         ref={dragMe1}
-        className="absolute scale-[0] left-[40%] top-[29%] flex justify-center items-center"
+        className="absolute scale-[0] left-[40%] top-[29%] flex justify-center items-center shadow-sm"
       >
         <DragMeImage1 />
       </div>
 
       <div
         ref={dragMe2}
-        className="absolute scale-[0] left-[40%] top-[29%] flex justify-center items-center"
+        className="absolute scale-[0] left-[40%] top-[29%] flex justify-center items-center shadow-xl"
       >
         <DragMeImage2 />
       </div>
 
       <div
         ref={dragMe3}
-        className="absolute scale-[0] left-[40%] top-[29%] flex justify-center items-center"
+        className="absolute scale-[0] left-[40%] top-[29%] flex justify-center items-center shadow-xl"
       >
         <DragMeImage3 />
       </div>
 
       <div
         ref={dragMe4}
-        className="absolute scale-[0] left-[40%] top-[29%] flex justify-center items-center"
+        className="absolute scale-[0] left-[40%] top-[29%] flex justify-center items-center shadow-xl"
       >
         <DragMeImage4 />
       </div>
 
       <div
         ref={dragMe5}
-        className="absolute scale-[0] left-[40%] top-[29%] flex justify-center items-center"
+        className="absolute scale-[0] left-[40%] top-[29%] flex justify-center items-center shadow-xl"
       >
         <DragMeImage5 />
       </div>

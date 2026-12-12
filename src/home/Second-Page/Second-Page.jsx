@@ -77,8 +77,8 @@ const SecondPage = () => {
       const img = document.createElement("img");
 
       img.style.position = "absolute";
-      img.style.width = "316px";         
-      img.style.height = "460px";        
+      img.style.width = "230px";         
+      img.style.height = "380px";        
       img.style.borderRadius = "40px";
       img.style.overflow = "hidden";
       img.style.objectFit = "cover";

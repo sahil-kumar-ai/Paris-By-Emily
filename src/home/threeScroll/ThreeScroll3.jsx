@@ -64,7 +64,7 @@ const ThreeScroll3 = () => {
                 CROISSANT
               </h1>
               <img
-                src="https://cdn.prod.website-files.com/684fc56fc7e02f3dad4a6138/68ccf078027f56988ffb3fb9_sticker-croissant-making-workshop.avif"
+                src="../Media/Cross.avif"
                 className="w-30 transform translate-y-1.5 h-auto scale-180"
                 alt=""
               />
@@ -92,7 +92,7 @@ const ThreeScroll3 = () => {
                 CROISSANT
               </h1>
               <img
-                src="https://cdn.prod.website-files.com/684fc56fc7e02f3dad4a6138/68ccf078027f56988ffb3fb9_sticker-croissant-making-workshop.avif"
+                src="../Media/Cross.avif"
                 className="w-30 transform translate-y-1.5 h-auto scale-180"
                 alt=""
               />
@@ -120,7 +120,7 @@ const ThreeScroll3 = () => {
                 CROISSANT
               </h1>
               <img
-                src="https://cdn.prod.website-files.com/684fc56fc7e02f3dad4a6138/68ccf078027f56988ffb3fb9_sticker-croissant-making-workshop.avif"
+                src="../Media/Cross.avif"
                 className="w-30 transform translate-y-1.5 h-auto scale-180"
                 alt=""
               />

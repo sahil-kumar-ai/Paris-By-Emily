@@ -151,7 +151,7 @@ const Project7 = () => {
 
         <div
                 ref={hoverImg}
-                className='pointer-events-none fixed top-0 left-0 z-50 h-115 w-79 rounded-[40px] overflow-hidden'
+                className='pointer-events-none fixed top-0 left-0 z-50 h-95 w-59 rounded-[40px] overflow-hidden'
                 style={{ opacity: 0, transform: "scale(0.95)" }}
             >
                 <img

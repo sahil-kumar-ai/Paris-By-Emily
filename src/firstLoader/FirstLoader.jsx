@@ -7,7 +7,7 @@
 //   useEffect(() => {
 //   document.body.style.overflow = "hidden";
 
-//   const video = document.querySelector(".image"); // ✅ ADDED (ONLY FIX)
+//   const video = document.querySelector(".image");
 
 //   const tl = gsap.timeline({
 //     defaults: { ease: "power4.out" },

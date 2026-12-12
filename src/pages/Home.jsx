@@ -12,7 +12,7 @@ import Project from "../home/projects/Project";
 import SideSlice from "../home/sideSlide/SideSlice";
 import DragMe from "../home/dragMe/DragMe";
 import Bottomtext from "../home/bottomText/Bottomtext";
-import Footer from "../home/footer/footer";
+import Footer from "../home/footer/Footer";
 import { useGSAP } from "@gsap/react";
 
 gsap.registerPlugin(ScrollTrigger);
