@@ -114,5 +114,3 @@ For questions or collaborations, please reach out through the repository issues.
 *Experience the art of modern web development inspired by Paris By Emily*
 
 ---
-
-<img width="1897" height="890" alt="ParisByEmily" src="https://github.com/user-attachments/assets/09288e66-0125-48d8-b6d6-027e3e32a71f" />
